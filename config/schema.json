@@ -1,0 +1,1738 @@
+{
+    "_auth": {
+        "table": "tbl_admin",
+        "username": "username",
+        "password": "password",
+        "hash_type": "md5"
+    },
+    "_sidebar": {
+        "Dashboard": {
+            "type": "default",
+            "source": "?table=null&page=dashboard"
+        },
+        "Manage Profile": {
+            "type": "default",
+            "source": "?table=tbl_site_profile&page=manage"
+        },
+        "Manage Homepage": {
+            "type": "default",
+            "source": "?table=tbl_extra&page=manage"
+        },
+        "Manage About Us": {
+            "type": "default",
+            "source": "?table=tbl_about&page=manage"
+        },
+        "Manage Blog": {
+            "type": "dropdown",
+            "Manage Blog": {
+                "type": "default",
+                "source": "?table=tbl_blog&page=manage"
+            },
+            "Manage Blog Category": {
+                "type": "default",
+                "source": "?table=tbl_blog_category&page=manage"
+            },
+            "Manage Blog Tag": {
+                "type": "default",
+                "source": "?table=tbl_blog_tag&page=manage"
+            }
+        },
+        "Manage Treatment": {
+            "type": "dropdown",
+            "Manage Treatment": {
+                "type": "default",
+                "source": "?table=tbl_treatment&page=manage"
+            },
+            "Manage Disease": {
+                "type": "default",
+                "source": "?table=tbl_disease&page=manage"
+            }
+        },
+        "Manage Hospital": {
+            "type": "dropdown",
+            "Manage Hospital": {
+                "type": "default",
+                "source": "?table=tbl_hospital&page=manage"
+            },
+            "Manage Gallery": {
+                "type": "default",
+                "source": "?table=tbl_hospital_gallery&page=manage"
+            }
+        },
+        "Manage Doctor": {
+            "type": "default",
+            "source": "?table=tbl_doctor&page=manage"
+        },
+        "Manage Testimonial": {
+            "type": "default",
+            "source": "?table=tbl_testimonial&page=manage"
+        },
+        "Manage Video Testimonial": {
+            "type": "default",
+            "source": "?table=tbl_video_testimonial&page=manage"
+        },
+        "Manage FAQ": {
+            "type": "default",
+            "source": "?table=tbl_faq&page=manage"
+        },
+        "Manage Newsletter": {
+            "type": "default",
+            "source": "?table=tbl_newsletter&page=manage"
+        },
+        "Manage Enquiry": {
+            "type": "default",
+            "source": "?table=tbl_enquiry&page=manage"
+        }
+    },
+    "tbl_about": {
+        "page_name": "About",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "title",
+            "image",
+            "short_des"
+        ],
+        "actions": [
+            "edit"
+        ],
+        "pre_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Pre Title",
+            "placeholder": "Enter Pre Title"
+        },
+        "title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Title",
+            "placeholder": "Enter Title"
+        },
+        "short_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Short Description"
+        },
+        "long_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Long Description"
+        },
+        "pre_title2": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Pre Title",
+            "placeholder": "Enter Pre Title"
+        },
+        "title2": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Title",
+            "placeholder": "Enter Title"
+        },
+        "short_des2": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Short Description"
+        },
+        "image": {
+            "input": "input",
+            "type": "file",
+            "required": false,
+            "label": "Choose main image",
+            "upload_path": "../uploads/about/"
+        },
+        "image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Image Alt",
+            "placeholder": "Enter Image Alt"
+        },
+        "image2": {
+            "input": "input",
+            "type": "file",
+            "required": false,
+            "label": "Choose Second image",
+            "upload_path": "../uploads/about/"
+        },
+        "image_alt2": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Image Alt",
+            "placeholder": "Enter Image Alt"
+        },
+        "breadcrumb_image": {
+            "input": "input",
+            "type": "file",
+            "required": false,
+            "label": "Choose Breadcrumb image",
+            "upload_path": "../uploads/about/"
+        },
+        "meta_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Meta Title",
+            "placeholder": "Enter Meta Title"
+        },
+        "meta_keywords": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Keywords",
+            "placeholder": "Enter Meta Keywords"
+        },
+        "meta_description": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta description",
+            "placeholder": "Enter Meta description"
+        }
+    },
+    "tbl_blog_category": {
+        "page_name": "Blog Category",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "name"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "name": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Title",
+            "placeholder": "Enter Title"
+        },
+        "slug": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Slug",
+            "placeholder": "Enter Slug",
+            "is_slug": true,
+            "slug_from": "name"
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": false,
+            "label": "Enter Position",
+            "placeholder": "Enter Position"
+        },
+        "meta_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Meta Title",
+            "placeholder": "Enter Meta Title"
+        },
+        "meta_keywords": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Keywords",
+            "placeholder": "Enter Meta Keywords"
+        },
+        "meta_description": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta description",
+            "placeholder": "Enter Meta description"
+        }
+    },
+    "tbl_blog_tag": {
+        "page_name": "Blog Tag",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "name"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "name": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Title",
+            "placeholder": "Enter Title"
+        },
+        "slug": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Slug",
+            "placeholder": "Enter Slug",
+            "is_slug": true,
+            "slug_from": "name"
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": false,
+            "label": "Enter Position",
+            "placeholder": "Enter Position"
+        },
+        "meta_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Meta Title",
+            "placeholder": "Enter Meta Title"
+        },
+        "meta_keywords": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Keywords",
+            "placeholder": "Enter Meta Keywords"
+        },
+        "meta_description": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta description",
+            "placeholder": "Enter Meta description"
+        }
+    },
+    "tbl_blog": {
+        "page_name": "Blog",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "title",
+            "image",
+            "short_des",
+            "date"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Title",
+            "placeholder": "Enter Title"
+        },
+        "slug": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Slug",
+            "placeholder": "Enter Slug",
+            "is_slug": true,
+            "slug_from": "title"
+        },
+        "category_id": {
+            "input": "select",
+            "type": "multiple",
+            "required": true,
+            "label": "Choose Categories",
+            "option_type": "dynamic",
+            "option_from": "tbl_blog_category",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "tags": {
+            "input": "select",
+            "type": "multiple",
+            "required": false,
+            "label": "Choose Tags",
+            "option_type": "dynamic",
+            "option_from": "tbl_blog_tag",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "image": {
+            "input": "input",
+            "type": "file",
+            "required": false,
+            "label": "Choose main image",
+            "upload_path": "../uploads/blog/"
+        },
+        "image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Image Alt",
+            "placeholder": "Enter Image Alt"
+        },
+        "short_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Short Description"
+        },
+        "long_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Long Description"
+        },
+        "date": {
+            "input": "input",
+            "type": "date",
+            "required": true,
+            "label": "Select date"
+        },
+        "author": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Author Name",
+            "placeholder": "Enter Author Name"
+        },
+        "breadcrumb_image": {
+            "input": "input",
+            "type": "file",
+            "required": false,
+            "label": "Choose Breadcrumb image",
+            "upload_path": "../uploads/blog/"
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": false,
+            "label": "Enter Position",
+            "placeholder": "Enter Position"
+        },
+        "meta_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Meta Title",
+            "placeholder": "Enter Meta Title"
+        },
+        "meta_keywords": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Keywords",
+            "placeholder": "Enter Meta Keywords"
+        },
+        "meta_description": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta description",
+            "placeholder": "Enter Meta description"
+        }
+    },
+    "tbl_hospital": {
+        "page_name": "Hospital",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "name",
+            "coordinates",
+            "address",
+            "status"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "name": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Hospital Name",
+            "placeholder": "Enter Hospital Name"
+        },
+        "coordinates": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Coordinates (Lat,Lng)",
+            "placeholder": "eg. 28.6139,77.2090"
+        },
+        "address": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Address",
+            "placeholder": "Enter Full Address"
+        },
+        "slug": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Slug",
+            "placeholder": "Auto generated from name",
+            "is_slug": true,
+            "slug_from": "name"
+        },
+        "pre_title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Pre Title",
+            "placeholder": "Enter Pre Title"
+        },
+        "title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Title",
+            "placeholder": "Enter Title"
+        },
+        "short_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": true,
+            "label": "Enter Short Description"
+        },
+        "long_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": true,
+            "label": "Enter Long Description"
+        },
+        "image": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Upload Main Image",
+            "upload_path": "../uploads/hospitals/"
+        },
+        "image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Image Alt Text",
+            "placeholder": "Image Alt Text"
+        },
+        "pre_title2": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Second Pre Title",
+            "placeholder": "Enter Second Pre Title"
+        },
+        "title2": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Second Title",
+            "placeholder": "Enter Second Title"
+        },
+        "des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": true,
+            "label": "Enter Description"
+        },
+        "show_on_page": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Show On Page",
+            "option_type": "static",
+            "options": {
+                "1": "Yes",
+                "0": "No"
+            }
+        },
+        "image_icon": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Upload Icon Image",
+            "upload_path": "../uploads/hospitals/"
+        },
+        "image_icon_alt": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Icon Alt Text",
+            "placeholder": "Icon Alt Text"
+        },
+        "status": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Status",
+            "option_type": "static",
+            "options": {
+                "1": "Active",
+                "0": "Inactive"
+            }
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": false,
+            "label": "Enter Sort Order",
+            "placeholder": "Enter Position Number"
+        },
+        "meta_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Meta Title",
+            "placeholder": "Meta Title"
+        },
+        "meta_keywords": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Keywords",
+            "placeholder": "Meta Keywords"
+        },
+        "meta_description": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Description",
+            "placeholder": "Meta Description"
+        }
+    },
+    "tbl_treatment": {
+        "page_name": "Treatment",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "name",
+            "image",
+            "title",
+            "status"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "name": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Name",
+            "placeholder": "Enter Name"
+        },
+        "slug": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Slug",
+            "placeholder": "Enter Slug",
+            "is_slug": true,
+            "slug_from": "name"
+        },
+        "title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Title",
+            "placeholder": "Enter Title"
+        },
+        "short_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Short Description"
+        },
+        "image": {
+            "input": "input",
+            "type": "file",
+            "required": false,
+            "label": "Choose Image",
+            "upload_path": "../uploads/treatment/"
+        },
+        "image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Image Alt",
+            "placeholder": "Enter Image Alt"
+        },
+        "main_image": {
+            "input": "input",
+            "type": "file",
+            "required": false,
+            "label": "Choose Main Image",
+            "upload_path": "../uploads/treatment/"
+        },
+        "main_image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Main Image Alt",
+            "placeholder": "Enter Image Alt"
+        },
+        "pre_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Pre Title",
+            "placeholder": "Enter Pre Title"
+        },
+        "title2": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Second Title",
+            "placeholder": "Enter Second Title"
+        },
+        "long_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Long Description"
+        },
+        "long_des2": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Long Description"
+        },
+        "long_des3": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Long Description"
+        },
+        "status": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Select Status",
+            "options": {
+                "1": "Active",
+                "0": "Inactive"
+            }
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": false,
+            "label": "Enter Sort Order",
+            "placeholder": "Enter Sort Order"
+        },
+        "meta_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Meta Title",
+            "placeholder": "Enter Meta Title"
+        },
+        "meta_keywords": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Keywords",
+            "placeholder": "Enter Meta Keywords"
+        },
+        "meta_description": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Description",
+            "placeholder": "Enter Meta Description"
+        }
+    },
+    "tbl_disease": {
+        "page_name": "Disease",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "name",
+            "slug",
+            "image",
+            "status"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "name": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Disease Name",
+            "placeholder": "Enter Disease Name"
+        },
+        "slug": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Slug",
+            "placeholder": "Enter Slug",
+            "is_slug": true,
+            "slug_from": "name"
+        },
+        "short_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Short Description"
+        },
+        "long_des": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Long Description"
+        },
+        "long_des2": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Long Description"
+        },
+        "long_des3": {
+            "input": "textarea",
+            "type": "editor",
+            "required": false,
+            "label": "Enter Long Description"
+        },
+        "main_image": {
+            "input": "input",
+            "type": "file",
+            "required": false,
+            "label": "Choose Main Image",
+            "upload_path": "../uploads/treatment/"
+        },
+        "main_image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Main Image Alt",
+            "placeholder": "Enter Image Alt"
+        },
+        "image": {
+            "input": "input",
+            "type": "file",
+            "required": false,
+            "label": "Upload Image",
+            "upload_path": "../uploads/treatment/"
+        },
+        "image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Image Alt Text",
+            "placeholder": "Image Alt Text"
+        },
+        "treatment_id": {
+            "input": "select",
+            "type": "dynamic",
+            "required": true,
+            "label": "Select Treatment",
+            "table": "tbl_treatment",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "status": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Select Status",
+            "options": {
+                "1": "Active",
+                "0": "Inactive"
+            }
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": false,
+            "label": "Sort Order",
+            "placeholder": "Enter sort order"
+        },
+        "meta_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Meta Title",
+            "placeholder": "Enter Meta Title"
+        },
+        "meta_keywords": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Meta Keywords",
+            "placeholder": "Enter Meta Keywords"
+        },
+        "meta_description": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Meta Description",
+            "placeholder": "Enter Meta Description"
+        }
+    },
+    "tbl_newsletter": {
+        "page_name": "Newsletter",
+        "page": [
+            "manage"
+        ],
+        "display": [
+            "email",
+            "status",
+            "date"
+        ],
+        "actions": [
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "email": {
+            "input": "input",
+            "type": "email",
+            "required": true,
+            "label": "Subscriber Email",
+            "placeholder": "Enter Email"
+        },
+        "status": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Subscription Status",
+            "options": {
+                "1": "Active",
+                "0": "Inactive"
+            }
+        }
+    },
+    "tbl_hospital_gallery": {
+        "page_name": "Hospital Gallery",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "hospital_id",
+            "image",
+            "image_alt",
+            "status",
+            "sort"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "hospital_id": {
+            "input": "select",
+            "type": "dynamic",
+            "required": true,
+            "label": "Select Hospital",
+            "table": "tbl_hospital",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "image": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Image",
+            "upload_path": "../uploads/about/"
+        },
+        "image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Image Alt Text",
+            "placeholder": "Enter Image Alt Text"
+        },
+        "status": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Status",
+            "options": {
+                "1": "Active",
+                "0": "Inactive"
+            }
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": false,
+            "label": "Sort Order",
+            "placeholder": "Enter Sort Order"
+        }
+    },
+    "tbl_enquiry": {
+        "page_name": "Enquiries",
+        "page": [
+            "manage"
+        ],
+        "display": [
+            "name",
+            "email",
+            "country",
+            "phone",
+            "message",
+            "time_stamp"
+        ],
+        "actions": [
+            "delete"
+        ],
+        "name": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Full Name",
+            "placeholder": "Enter Full Name"
+        },
+        "email": {
+            "input": "input",
+            "type": "email",
+            "required": true,
+            "label": "Email",
+            "placeholder": "Enter Email"
+        },
+        "country": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Country",
+            "placeholder": "Enter Country"
+        },
+        "phone": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Phone",
+            "placeholder": "Enter Phone Number"
+        },
+        "message": {
+            "input": "textarea",
+            "type": "text",
+            "required": false,
+            "label": "Message",
+            "placeholder": "Enter Message"
+        },
+        "time_stamp": {
+            "input": "none",
+            "type": "timestamp",
+            "required": false,
+            "label": "Timestamp"
+        }
+    },
+    "tbl_doctor": {
+        "page_name": "Doctor",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "hospital_id",
+            "name",
+            "image",
+            "treatment_id",
+            "status"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "hospital_id": {
+            "input": "select",
+            "type": "dynamic",
+            "required": true,
+            "label": "Select Hospital",
+            "table": "tbl_hospital",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "name": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Doctor Name",
+            "placeholder": "Enter Doctor Name"
+        },
+        "slug": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Enter Slug",
+            "placeholder": "Enter Slug",
+            "is_slug": true,
+            "slug_from": "name"
+        },
+        "image": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Doctor Image",
+            "upload_path": "../uploads/about/"
+        },
+        "image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Image Alt Text",
+            "placeholder": "Enter Image Alt Text"
+        },
+        "highest_edu": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Doctor Highest Education",
+            "placeholder": "Enter Doctor Highest Education"
+        },
+        "treatment_id": {
+            "input": "select",
+            "type": "dynamic",
+            "required": true,
+            "label": "Select Treatment",
+            "table": "tbl_treatment",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "about_doctor": {
+            "input": "textarea",
+            "type": "editor",
+            "required": true,
+            "label": "About Doctor",
+            "placeholder": "Enter details about the doctor"
+        },
+        "specialization": {
+            "input": "textarea",
+            "type": "editor",
+            "required": true,
+            "label": "Specialization",
+            "placeholder": "Enter doctor's specialization"
+        },
+        "education_experience": {
+            "input": "textarea",
+            "type": "editor",
+            "required": true,
+            "label": "Education & Experience",
+            "placeholder": "Enter education and experience details"
+        },
+        "status": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Status",
+            "options": {
+                "1": "Active",
+                "0": "Inactive"
+            }
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": true,
+            "label": "Sort Order",
+            "placeholder": "Enter Sort Order"
+        },
+        "meta_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Meta Title",
+            "placeholder": "Enter Meta Title"
+        },
+        "meta_keywords": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Meta Keywords",
+            "placeholder": "Enter Meta Keywords"
+        },
+        "meta_description": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Meta Description",
+            "placeholder": "Enter Meta Description"
+        }
+    },
+    "tbl_testimonial": {
+        "page_name": "Testimonials",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "doctor_id",
+            "treatment_id",
+            "name",
+            "date",
+            "review"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "doctor_id": {
+            "input": "select",
+            "type": "dynamic",
+            "required": false,
+            "label": "Select Doctor",
+            "table": "tbl_doctor",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "treatment_id": {
+            "input": "select",
+            "type": "dynamic",
+            "required": false,
+            "label": "Select Treatment",
+            "table": "tbl_treatment",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "name": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Patient Name",
+            "placeholder": "Enter Patient Name"
+        },
+        "date": {
+            "input": "input",
+            "type": "date",
+            "required": true,
+            "label": "Date",
+            "placeholder": "Select Date"
+        },
+        "review": {
+            "input": "textarea",
+            "type": "editor",
+            "required": true,
+            "label": "Review",
+            "placeholder": "Enter Testimonial/Review"
+        },
+        "status": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Status",
+            "options": {
+                "1": "Active",
+                "0": "Inactive"
+            }
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": true,
+            "label": "Sort Order",
+            "placeholder": "Enter Sort Order"
+        }
+    },
+    "tbl_faq": {
+        "page_name": "FAQs",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "hospital_id",
+            "doctor_id",
+            "question",
+            "answer",
+            "status"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "hospital_id": {
+            "input": "select",
+            "type": "dynamic",
+            "required": false,
+            "label": "Select Hospital",
+            "table": "tbl_hospital",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "doctor_id": {
+            "input": "select",
+            "type": "dynamic",
+            "required": false,
+            "label": "Select Doctor",
+            "table": "tbl_doctor",
+            "option_value": "id",
+            "option_text": "name"
+        },
+        "show_on_homepage": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Show on Homepage",
+            "options": {
+                "1": "Yes",
+                "0": "No"
+            }
+        },
+        "question": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Question",
+            "placeholder": "Enter FAQ question"
+        },
+        "answer": {
+            "input": "textarea",
+            "type": "text",
+            "required": true,
+            "label": "Answer",
+            "placeholder": "Enter answer"
+        },
+        "status": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Status",
+            "options": {
+                "1": "Active",
+                "0": "Inactive"
+            }
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": false,
+            "label": "Sort Order",
+            "placeholder": "Enter sort order"
+        }
+    },
+    "tbl_site_profile": {
+        "page_name": "Site Profile",
+        "page": [
+            "edit"
+        ],
+        "display": [
+            "site_name",
+            "logo",
+            "footer_logo",
+            "favicon",
+            "phone1",
+            "email1",
+            "address1"
+        ],
+        "actions": [
+            "edit"
+        ],
+        "site_name": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Site Name",
+            "placeholder": "Enter site name"
+        },
+        "logo": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Logo",
+            "upload_path": "../uploads/"
+        },
+        "footer_logo": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Footer Logo",
+            "upload_path": "../uploads/"
+        },
+        "favicon": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Favicon",
+            "upload_path": "../uploads/"
+        },
+        "about": {
+            "input": "textarea",
+            "type": "text",
+            "required": false,
+            "label": "About Site",
+            "placeholder": "Enter about information"
+        },
+        "phone1": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Primary Phone",
+            "placeholder": "Enter primary phone number"
+        },
+        "phone2": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Secondary Phone",
+            "placeholder": "Enter secondary phone number"
+        },
+        "email1": {
+            "input": "input",
+            "type": "email",
+            "required": false,
+            "label": "Primary Email",
+            "placeholder": "Enter primary email"
+        },
+        "email2": {
+            "input": "input",
+            "type": "email",
+            "required": false,
+            "label": "Secondary Email",
+            "placeholder": "Enter secondary email"
+        },
+        "address1": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Primary Address",
+            "placeholder": "Enter primary address"
+        },
+        "address2": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Secondary Address",
+            "placeholder": "Enter secondary address"
+        },
+        "fb_link": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Facebook Link",
+            "placeholder": "Enter Facebook link"
+        },
+        "insta_link": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Instagram Link",
+            "placeholder": "Enter Instagram link"
+        },
+        "yt_link": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "YouTube Link",
+            "placeholder": "Enter YouTube link"
+        },
+        "linkedin_link": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "LinkedIn Link",
+            "placeholder": "Enter LinkedIn link"
+        },
+        "x_link": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "X (Twitter) Link",
+            "placeholder": "Enter X (Twitter) link"
+        },
+        "meta_title": {
+            "input": "input",
+            "type": "text",
+            "required": false,
+            "label": "Enter Meta Title",
+            "placeholder": "Enter Meta Title"
+        },
+        "meta_keywords": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Keywords",
+            "placeholder": "Enter Meta Keywords"
+        },
+        "meta_description": {
+            "input": "textarea",
+            "type": "default",
+            "required": false,
+            "label": "Enter Meta Description",
+            "placeholder": "Enter Meta Description"
+        }
+    },
+    "tbl_extra": {
+        "page_name": "Site Extra Settings",
+        "page": [
+            "edit"
+        ],
+        "display": [
+            "homepage_title",
+            "achievement_title",
+            "blog_sec_title",
+            "testimonial_sec_title",
+            "footer_newsletter_text"
+        ],
+        "actions": [
+            "edit"
+        ],
+        "homepage_banner_subtitle": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Homepage Banner Subtitle",
+            "placeholder": "Enter banner subtitle"
+        },
+        "homepage_pretitle": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Homepage Pretitle",
+            "placeholder": "Enter pretitle"
+        },
+        "homepage_title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Homepage Title",
+            "placeholder": "Enter homepage title"
+        },
+        "homepage_desc": {
+            "input": "textarea",
+            "type": "editor",
+            "required": true,
+            "label": "Homepage Description",
+            "placeholder": "Enter homepage description"
+        },
+        "achievement_pretitle": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Pretitle",
+            "placeholder": "Enter achievement pretitle"
+        },
+        "achievement_title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Title",
+            "placeholder": "Enter achievement title"
+        },
+        "achievement_num1": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Number 1"
+        },
+        "achievement_text1": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Text 1"
+        },
+        "achievement_num2": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Number 2"
+        },
+        "achievement_text2": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Text 2"
+        },
+        "achievement_num3": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Number 3"
+        },
+        "achievement_text3": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Text 3"
+        },
+        "achievement_num4": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Number 4"
+        },
+        "achievement_text4": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Text 4"
+        },
+        "achievement_image": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Achievement Image",
+            "upload_path": "../uploads/about/"
+        },
+        "achievement_image_alt": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Achievement Image Alt"
+        },
+        "blog_sec_title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Blog Section Title"
+        },
+        "testimonial_sec_title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Testimonial Section Title"
+        },
+        "footer_newsletter_text": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Footer Newsletter Text"
+        },
+        "loader_image": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Loader Image",
+            "upload_path": "../uploads/"
+        },
+        "treatment_page_title": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Treatment Page Title"
+        },
+        "treatment_page_desc": {
+            "input": "textarea",
+            "type": "editor",
+            "required": true,
+            "label": "Treatment Page Description"
+        },
+        "treatment_page_image": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Treatment Page Image",
+            "upload_path": "../uploads/about/"
+        },
+        "contact_page_text": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "Contact Page Text"
+        }
+    },
+    "tbl_video_testimonial": {
+        "page_name": "Video Testimonial",
+        "page": [
+            "add",
+            "edit",
+            "manage"
+        ],
+        "display": [
+            "thumbnail",
+            "yt_video_link",
+            "status"
+        ],
+        "actions": [
+            "add",
+            "edit",
+            "delete",
+            "activate",
+            "deactivate"
+        ],
+        "thumbnail": {
+            "input": "input",
+            "type": "file",
+            "required": true,
+            "label": "Choose Thumbnail",
+            "upload_path": "../uploads/video/"
+        },
+        "yt_video_link": {
+            "input": "input",
+            "type": "text",
+            "required": true,
+            "label": "YouTube Link",
+            "placeholder": "Enter YouTube link"
+        },
+        "status": {
+            "input": "select",
+            "type": "default",
+            "required": true,
+            "label": "Status",
+            "options": {
+                "1": "Active",
+                "0": "Inactive"
+            }
+        },
+        "sort": {
+            "input": "input",
+            "type": "number",
+            "required": true,
+            "label": "Sort Order",
+            "placeholder": "Enter Sort Order"
+        }
+    }
+}
